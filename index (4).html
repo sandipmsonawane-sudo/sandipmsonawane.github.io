@@ -1,65 +1,310 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Insurance and financial planning guidance from Sandip Sonawane. Explore life insurance, health insurance and financial planning options.">
-<title>Sandip Sonawane | Insurance & Financial Planning</title>
-<style>
-:root{--navy:#10233f;--blue:#1459a6;--gold:#e9b44c;--ink:#1c2b3a;--muted:#607086;--paper:#f5f8fc;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:var(--paper)}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{background:var(--white);position:sticky;top:0;z-index:5;box-shadow:0 2px 16px #10233f12}
-.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;color:var(--navy);font-size:1.12rem}.brand span{color:var(--blue)}
-nav{display:flex;gap:20px;align-items:center;font-size:.92rem;color:#34465b}nav a:hover{color:var(--blue)}
-.btn{display:inline-block;padding:12px 20px;border-radius:9px;background:var(--blue);color:white;font-weight:700;border:0}.btn.gold{background:var(--gold);color:#19283a}.btn.outline{background:transparent;border:1px solid #ffffff99;color:white}
-.hero{background:linear-gradient(115deg,#10233f 0%,#164c85 100%);color:white;padding:86px 0 78px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:42px;align-items:center}.eyebrow{color:#f3cb78;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2.4rem,5vw,4.25rem);line-height:1.08;margin:14px 0 18px;letter-spacing:-.04em}.hero p{font-size:1.1rem;color:#e1eaf5;max-width:640px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.profile{border:1px solid #ffffff30;background:#ffffff12;border-radius:22px;padding:30px;text-align:center}.avatar{width:116px;height:116px;border-radius:50%;margin:0 auto 16px;background:#e9b44c;color:#10233f;display:grid;place-items:center;font-size:2.6rem;font-weight:800;border:5px solid #ffffff55}.profile strong{display:block;font-size:1.2rem}.profile small{color:#d7e4f3}
-section{padding:70px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 34px}.section-head h2{font-size:2rem;color:var(--navy);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:26px;border-radius:16px;box-shadow:0 8px 28px #10233f0c;border:1px solid #e8edf4}.card .ico{width:44px;height:44px;border-radius:12px;background:#eaf2fc;display:grid;place-items:center;color:var(--blue);font-size:1.35rem}.card h3{margin:15px 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
-.about{background:white}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:center}.about-art{min-height:280px;border-radius:20px;background:linear-gradient(145deg,#e7f0fb,#fff2d7);display:grid;place-items:center;text-align:center;padding:30px;color:var(--navy)}.about-art b{font-size:3.5rem;display:block}.about-copy h2{font-size:2rem;color:var(--navy);margin:0 0 12px}.about-copy p{color:var(--muted)}
-.check{background:#edf4fc}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:white;border-radius:14px;padding:22px}.step b{color:var(--blue);font-size:1.5rem}
-.contact{background:var(--navy);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d4dfed}.contact-box{max-width:760px;margin:auto;background:#ffffff12;border:1px solid #ffffff25;border-radius:18px;padding:28px;text-align:center}.contact-box p{color:#e0e9f4}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
-footer{background:#0a192d;color:#c5d1df;padding:22px 0;font-size:.86rem}.footer-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.note{font-size:.8rem;color:#718096;margin-top:18px}
-@media(max-width:760px){nav{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.profile{max-width:360px}.cards,.steps{grid-template-columns:1fr}.hero{padding:62px 0}.about-art{min-height:190px}section{padding:54px 0}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandip Mohan Sonawane | Trusted Life & Health Insurance Advisor - sandipsonawane.com</title>
+  <meta name="description" content="Official website of Sandip Mohan Sonawane (sandipsonawane.com), trusted Life & Health Insurance Advisor in Ambernath (East), Maharashtra. Serving 17,000+ happy policyholders across LIC, Tata AIA, Star Health & top Indian insurers." />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#051526',
+              900: '#0A2540',
+              800: '#103458',
+              700: '#184673',
+            },
+            royal: {
+              600: '#0284C7',
+              500: '#0EA5E9',
+              100: '#E0F2FE',
+              50: '#F0F9FF',
+            },
+            gold: {
+              600: '#D97706',
+              500: '#F59E0B',
+              400: '#FBBF24',
+              100: '#FEF3C7',
+            },
+          },
+        },
+      },
+    };
+  </script>
 </head>
-<body>
-<header><div class="wrap nav">
-<a class="brand" href="#home">SANDIP <span>SONAWANE</span></a>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#checkup">Financial Check-up</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="https://wa.me/919820828348" target="_blank" rel="noopener">WhatsApp</a>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><div class="eyebrow">Insurance • Protection • Planning</div>
-<h1>Plan today.<br>Protect tomorrow.</h1>
-<p>Practical guidance for life insurance, health insurance and financial planning—helping you understand your options and make informed decisions for your family's future.</p>
-<div class="hero-actions"><a class="btn gold" href="#contact">Talk to Sandip</a><a class="btn outline" href="#services">Explore Services</a></div></div>
-<div class="profile"><div class="avatar">SS</div><strong>Sandip Sonawane</strong><small>Insurance Product Expert</small><p>Personal guidance for your protection and planning needs.</p></div>
-</div></section>
-<section id="services"><div class="wrap"><div class="section-head"><h2>How I can help</h2><p>Explore the key areas where you can get information and planning support.</p></div>
-<div class="cards">
-<div class="card"><div class="ico">🛡️</div><h3>Life Insurance</h3><p>Understand life cover, family protection and policy options from LIC and Tata AIA.</p></div>
-<div class="card"><div class="ico">＋</div><h3>Health Insurance</h3><p>Explore health insurance and mediclaim options, including plans from Star Health.</p></div>
-<div class="card"><div class="ico">📈</div><h3>Financial Planning</h3><p>Discuss savings goals, investment choices, SIPs and a plan for future financial needs.</p></div>
-</div></div></section>
-<section class="about" id="about"><div class="wrap about-grid">
-<div class="about-art"><div><b>SS</b><strong>Protection • Planning • Guidance</strong></div></div>
-<div class="about-copy"><h2>Meet Sandip Sonawane</h2><p>I help individuals and families understand insurance and financial-planning choices. My approach is to first understand your needs, explain relevant options clearly and help you compare benefits, costs and conditions before you decide.</p><p>Whether you are planning for family protection, medical expenses, savings or long-term goals, start with a conversation about what matters to you.</p><a class="btn" href="#contact">Get in touch</a></div>
-</div></section>
-<section class="check" id="checkup"><div class="wrap"><div class="section-head"><h2>Free Financial Health Check-up</h2><p>A simple conversation to review whether your current financial preparation is on track.</p></div>
-<div class="steps">
-<div class="step"><b>01</b><h3>Savings readiness</h3><p>Are your savings adequate for your monthly income and responsibilities?</p></div>
-<div class="step"><b>02</b><h3>Income interruption</h3><p>Could your family manage essential expenses if income stopped for a few months?</p></div>
-<div class="step"><b>03</b><h3>Family protection</h3><p>Would your family's needs be protected if the main earning member were unavailable?</p></div>
-</div><p style="text-align:center;margin-top:26px"><a class="btn" href="https://wa.me/919820828348?text=I%20would%20like%20a%20free%20Financial%20Health%20Check-up" target="_blank" rel="noopener">Request a free check-up</a></p></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="section-head"><h2>Let's discuss your goals</h2><p>Contact Sandip Sonawane for an initial conversation about your insurance or financial-planning needs.</p></div>
-<div class="contact-box"><h3>Sandip Sonawane</h3><p>Insurance Product Expert</p><p><strong>Call / WhatsApp: +91 98208 28348</strong></p><div class="contact-actions"><a class="btn gold" href="tel:+919820828348">Call now</a><a class="btn outline" href="https://wa.me/919820828348" target="_blank" rel="noopener">WhatsApp now</a></div><p class="note">Insurance products are subject to policy terms, conditions, exclusions and underwriting. Investment-related returns are not guaranteed unless expressly stated in the product documents. Please review official product documents before making a decision.</p></div>
-</div></section>
-</main>
-<footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Sandip Sonawane. All rights reserved.</span><span>www.sandipsonawane.com</span></div></footer>
-</body></html>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-royal-600 selection:text-white">
+
+  <!-- ==================== TOP ANNOUNCEMENT & CONTACT BAR ==================== -->
+  <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 text-amber-400 font-semibold">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>sandipsonawane.com</span>
+        </span>
+        <span class="hidden md:inline text-slate-500">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-slate-300">
+          <i class="fa-solid fa-location-dot text-royal-500"></i>
+          Ambernath (East), Maharashtra, India
+        </span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <a href="mailto:sandipsonawane@hotmail.com" class="hidden lg:inline-flex items-center gap-1.5 hover:text-amber-400 transition">
+          <i class="fa-solid fa-envelope text-royal-500"></i>
+          <span>sandipsonawane@hotmail.com</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <a id="topCallLink" href="tel:+919820828348" class="inline-flex items-center gap-1.5 font-semibold text-white hover:text-amber-400 transition">
+            <i class="fa-solid fa-phone text-emerald-400"></i>
+            <span class="advisor-phone-display">+91 98208 28348</span>
+          </a>
+          <button onclick="openEditContactModal()" title="Customize Your Phone Number" class="text-[11px] bg-white/10 hover:bg-white/20 text-amber-300 px-2 py-0.5 rounded-md transition">
+            <i class="fa-solid fa-pen-to-square mr-0.5"></i> Edit No.
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo & Name -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-navy-900 to-royal-600 flex items-center justify-center text-white font-display font-extrabold text-lg sm:text-xl shadow-md group-hover:scale-105 transition">
+            SS
+          </div>
+          <div>
+            <div class="font-display font-bold text-navy-900 text-base sm:text-lg leading-tight">
+              Sandip Mohan Sonawane
+            </div>
+            <div class="text-[11px] sm:text-xs font-medium text-royal-600 flex items-center gap-1">
+              <span>Life & Health Insurance Advisor</span>
+              <span class="hidden sm:inline text-slate-400">• 17,000+ Clients</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+          <a href="#about" class="hover:text-royal-600 transition">Advisor Profile</a>
+          <a href="#calculators" class="hover:text-royal-600 transition flex items-center gap-1">
+            <span>Premium Calculators</span>
+            <span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-1.5 py-0.5 rounded-full">LIVE</span>
+          </a>
+          <a href="#companies" class="hover:text-royal-600 transition">Insurers & Plans</a>
+          <a href="#services" class="hover:text-royal-600 transition">Services</a>
+          <a href="#testimonials" class="hover:text-royal-600 transition">Reviews & FAQ</a>
+        </nav>
+
+        <!-- Header CTAs -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a id="headerWhatsappBtn" href="https://wa.me/919820828348?text=Hello%20Sandip%20Sir,%20I%20visited%20sandipsonawane.com%20and%20would%20like%20insurance%20guidance." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="#enquiry" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy-950 text-sm font-bold shadow-sm transition">
+            <span>Free Quote</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 transition" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-600">Advisor Profile & Track Record</a>
+      <a href="#calculators" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-600">Premium & Maturity Calculators</a>
+      <a href="#companies" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-600">Life & Mediclaim Companies</a>
+      <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-600">Policy & Claim Services</a>
+      <a href="#testimonials" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-600">Testimonials & FAQs</a>
+      <div class="pt-2 grid grid-cols-2 gap-2.5">
+        <a id="mobileMenuCallBtn" href="tel:+919820828348" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-navy-900 text-white font-semibold text-sm">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+        <a href="#enquiry" onclick="toggleMobileMenu()" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-amber-500 text-navy-950 font-bold text-sm">
+          <i class="fa-solid fa-file-signature"></i> Free Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white pt-10 pb-16 sm:pt-14 sm:pb-20">
+    <!-- Subtle Decorative Background Elements -->
+    <div class="absolute inset-0 pointer-events-none opacity-20">
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-royal-500 blur-3xl"></div>
+      <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-amber-500 blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- Left Column: Headline, Trust Badges & Advisor Portrait Card -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Domain & Location Pill -->
+          <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 rounded-full px-4 py-1.5 text-xs sm:text-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="font-semibold text-amber-300">sandipsonawane.com</span>
+            <span class="text-slate-400">|</span>
+            <span class="text-slate-200"><i class="fa-solid fa-location-dot text-royal-500 mr-1"></i>Ambernath (East), Maharashtra</span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight">
+            Sandip Mohan Sonawane —
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-yellow-200">
+              Trusted Life & Health Insurance Advisor
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Securing families, professionals, and business owners with unbiased financial planning, guaranteed wealth solutions, comprehensive mediclaim protection, and dedicated doorstep & digital claim support.
+          </p>
+
+          <!-- Advisor Portrait + Direct Contact Showcase Card -->
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center gap-5 shadow-xl">
+            <!-- Dedicated Portrait Frame with Live Upload Preview -->
+            <div class="relative shrink-0 group">
+              <div class="w-32 h-40 sm:w-36 sm:h-44 rounded-2xl overflow-hidden border-2 border-amber-400 bg-slate-200 shadow-lg relative flex flex-col items-center justify-center">
+                <img
+                  id="advisorPortraitImg"
+                  src="1001342286.jpg"
+                  onerror="this.onerror=null; this.src='https://placehold.co/320x380/103458/FBBF24?text=Sandip+Sonawane';"
+                  alt="Sandip Mohan Sonawane - Life & Health Insurance Advisor Portrait"
+                  class="advisor-portrait-img w-full h-full object-cover object-top"
+                />
+                <!-- Subtle Hover Overlay Upload Button -->
+                <label for="photoUploadInput" class="opacity-0 group-hover:opacity-100 focus-within:opacity-100 absolute inset-x-0 bottom-0 bg-navy-950/85 hover:bg-amber-500 hover:text-navy-950 text-white text-[11px] font-semibold py-1.5 px-2 text-center cursor-pointer transition flex items-center justify-center gap-1">
+                  <i class="fa-solid fa-camera"></i>
+                  <span>Change Photo</span>
+                </label>
+                <input id="photoUploadInput" type="file" accept="image/*" class="hidden" onchange="previewAdvisorPhoto(event)" />
+              </div>
+              <span class="absolute -top-2.5 -right-2.5 bg-amber-500 text-navy-950 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow">
+                IRDAI Certified
+              </span>
+            </div>
+
+            <!-- Advisor Quick Credentials & Direct Contact -->
+            <div class="flex-1 text-center sm:text-left space-y-2.5">
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                <span class="bg-royal-600/30 border border-royal-400/40 text-royal-100 text-xs font-semibold px-2.5 py-0.5 rounded-full">LIC of India</span>
+                <span class="bg-royal-600/30 border border-royal-400/40 text-royal-100 text-xs font-semibold px-2.5 py-0.5 rounded-full">Tata AIA Life</span>
+                <span class="bg-royal-600/30 border border-royal-400/40 text-royal-100 text-xs font-semibold px-2.5 py-0.5 rounded-full">Star Health</span>
+              </div>
+
+              <div class="text-sm text-slate-200">
+                <span class="font-semibold text-white">Direct Consultation Desk:</span> Ambernath (East), Thane District & Online All-India Support
+              </div>
+
+              <!-- Click-to-Call & WhatsApp Action Buttons -->
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 pt-1">
+                <a id="heroCallBtn" href="tel:+919820828348" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm shadow-md transition">
+                  <i class="fa-solid fa-phone-volume"></i>
+                  <span class="advisor-phone-display">+91 98208 28348</span>
+                </a>
+                <a id="heroWhatsappBtn" href="https://wa.me/919820828348?text=Hello%20Sandip%20Sir,%20I%20would%20like%20to%20discuss%20Life%20/%20Health%20Insurance%20plans." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm shadow-md transition">
+                  <i class="fa-brands fa-whatsapp text-base"></i>
+                  <span>Chat on WhatsApp</span>
+                </a>
+              </div>
+
+              <div class="text-xs text-slate-300 flex items-center justify-center sm:justify-start gap-2 pt-0.5">
+                <i class="fa-solid fa-envelope text-amber-400"></i>
+                <a href="mailto:sandipsonawane@hotmail.com" class="hover:underline">sandipsonawane@hotmail.com</a>
+                <span class="text-slate-500">•</span>
+                <button onclick="openEditContactModal()" class="text-amber-300 hover:underline font-medium">Set Your Mobile No.</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Calculator Jump Links -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#calculators" onclick="switchCalcTab('life')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-sm font-semibold transition">
+              <i class="fa-solid fa-calculator text-amber-400"></i>
+              <span>Calculate Life Premium & Maturity</span>
+            </a>
+            <a href="#calculators" onclick="switchCalcTab('health')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-sm font-semibold transition">
+              <i class="fa-solid fa-heart-pulse text-rose-400"></i>
+              <span>Mediclaim Premium Estimator</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: High-Converting Quick Callback Lead Form -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-7 shadow-2xl border border-slate-200/80">
+            <div class="flex items-center justify-between mb-1">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-royal-600 bg-royal-50 px-3 py-1 rounded-full">
+                <i class="fa-solid fa-bolt"></i> Free Advisory & Quote
+              </span>
+              <span class="text-xs text-emerald-600 font-semibold flex items-center gap-1">
+                <i class="fa-solid fa-circle-check"></i> Zero Consultation Fee
+              </span>
+            </div>
+            <h2 class="font-display font-bold text-xl sm:text-2xl text-navy-900 mt-2">
+              Get Best Plan & Premium Quote
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 mb-4">
+              Compare top Indian insurers & get a customized brochure from Sandip Sonawane.
+            </p>
+
+            <form id="heroLeadForm" onsubmit="handleLeadSubmit(event, 'Hero Quick Callback')" class="space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                <input type="text" name="fullName" required placeholder="e.g. Rajesh Sharma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-royal-600 focus:ring-2 focus:ring-royal-500/20 outline-none text-sm" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Mobile / WhatsApp No. *</label>
+                  <input type="tel" name="phone" required pattern="[0-9+\s-]{10,15}" placeholder="e.g. 98201 XXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-royal-600 focus:ring-2 focus:ring-royal-500/20 outline-none text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">City / Area *</label>
+                  <input type="text" name="city" required value="Ambernath" placeholder="e.g. Ambernath / Thane" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-royal-600 focus:ring-2 focus:ring-royal-500/20 outline-none text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Looking For *</label>
+                <select name="category" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-royal-600 focus:ring-2 focus:ring-royal-500/20 outline-none text-sm bg-white">
+                  <option value="LIC Endowment / Money Back Plan">LIC Savings / Endowment / Jeevan Umang</option>
+                  <option value="Tata AIA Life / Guaranteed Return Plan">Tata AIA Life / Fortune Guarantee Plan</option>
+                  <option value="Star Health / Family Mediclaim">Star Health / Family Floater Mediclaim</option>
+                  <option value="High-Cover Term Life Insurance">High-Cover Term Insurance (₹1 Cr+)</option>
+                  <option value="Child Higher Education & Marriage Plan">Child Education & Marriage Goal Plan</option>
+                  <option value="Retirement & Immediate Annuity Pension">Retirement & Lifetime Pension Plan</option>
+                  <option value="Business Insurance / MWP Act / Keyman">Business Protection (MWP Act / Keyman)</option>
+                  <option value="Existing Policy Revival / Claim Assistance">Policy Revival / Claim / Nomination Help</option>
+                </select>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-navy-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/25 transition flex items-center justify-center gap-2 cursor-pointer">
+                <span>Request Fre
